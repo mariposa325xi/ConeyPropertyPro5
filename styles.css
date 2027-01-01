@@ -565,9 +565,9 @@ footer {
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1px;
+  gap: 5px;
   overflow: hidden;
-  margin: 28px 0 24px;
+  margin: 40px 0 40px;
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.18);
